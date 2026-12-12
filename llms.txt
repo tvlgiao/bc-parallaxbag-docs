@@ -1,0 +1,21 @@
+# ParallaxBag BigCommerce Theme Documentation
+
+> ParallaxBag is a parallax BigCommerce Stencil theme by PapaThemes for bag and fashion stores. Theme designed and developed by papathemes. Contact for support via email tvlgiao@gmail.com.
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/paralbag-bag-store-parallax-stencil-bigcommerce-theme/
+
+## Documentation
+
+- [Home](https://bc-parallaxbag-docs.papathemes.com/): Theme designed and developed by papathemes. Contact for support via email tvlgiao@gmail.com.
+- [Customization](https://bc-parallaxbag-docs.papathemes.com/customization.html): This page will explain all configuration available and how to edit each section appear on theme. Let's view the first homepage.
+- [FAQs](https://bc-parallaxbag-docs.papathemes.com/faqs.html): Open Theme Editor > Carousel section > check to the option Allows image to stretch on large screens:
+- [Headers & Footers](https://bc-parallaxbag-docs.papathemes.com/headers-footers.html): This page will instruct you how to edit the headers, footers and carousel.
+- [Install the theme](https://bc-parallaxbag-docs.papathemes.com/installation.html): When a new theme appears, click on the button Apply Theme as showing below:
+- [Quick Start Guide](https://bc-parallaxbag-docs.papathemes.com/quickstart.html): This theme provides a powerful Theme Editor with many options let you change styles, colors, fonts and more.
+- [Theme Settings](https://bc-parallaxbag-docs.papathemes.com/settings.html): Theme Settings or Theme Editor is a graphical user interface, lets you configure all features which the theme supports.
+- [Help & Support](https://bc-parallaxbag-docs.papathemes.com/support.html): If you have any problem, don't hesistate to contact us via email tvlgiao@gmail.com.
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
